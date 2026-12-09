@@ -19,3 +19,5 @@
 - `#2ED4C7`
 - `#82ECE4`
 - `#D9FAF6`
+
+Публикация: GitHub Pages через GitHub Actions.
