@@ -31,7 +31,10 @@
     .brand-mark { width:34px; height:34px; display:grid; place-items:center; border-radius:11px; color:var(--ocean); background:linear-gradient(135deg,var(--aqua),var(--mint)); box-shadow:0 0 28px rgba(46,212,199,.22); font-size:17px; }
     .eyebrow { color:var(--aqua); font-size:12px; letter-spacing:.28em; text-transform:uppercase; font-weight:700; }
     h1 { margin:0; max-width:100%; white-space:normal; overflow-wrap:break-word; font-size:clamp(18px,5.2vw,58px); line-height:1.08; letter-spacing:-.055em; font-weight:780; }
-    h1 span { color:var(--aqua); }
+    .hero-first-line { display:flex; flex-wrap:wrap; align-items:baseline; column-gap:.22em; }
+    .hero-accent, .hero-second-line { color:var(--aqua); }
+    .hero-second-line { display:block; margin-left:clamp(48px,15%,180px); }
+    @media (max-width:620px) { .hero-second-line { margin-left:clamp(24px,8vw,64px); } }
     .intro { color:#b8d9d5; font-size:16px; line-height:1.65; margin:14px 0 0; }
     .section-head { margin:56px 0 20px; }
     h2 { margin:0; font-size:19px; letter-spacing:.02em; }
@@ -85,7 +88,7 @@
     </header>
 
     <section aria-labelledby="main-title">
-      <h1 id="main-title">Все инженерные инструменты <span>— в одном рабочем пространстве.</span></h1>
+      <h1 id="main-title"><span class="hero-first-line"><span>Все инженерные инструменты</span><span class="hero-accent">— в одном</span></span><span class="hero-second-line">рабочем пространстве.</span></h1>
       <p class="intro">Выберите нужный проект — он откроется в новой вкладке.</p>
     </section>
 
